@@ -1,0 +1,38 @@
+// Counter Code
+import React, { useReducer } from 'react'
+
+function UseReducer() {
+  const InitialValue={
+    count:0
+  }
+  const reducerFn = (state, action) => {
+    switch (action.type) {
+      case "Increment":
+        return { count: state.count + 1 };
+        break;
+      case "Decrement":
+        return { count: state.count - 1 };
+        break;
+      default:
+        return state; 
+    }
+  };
+      const [state,dispatch]=useReducer(reducerFn,InitialValue);    
+
+      const btn={
+        color:"red",
+        backgroundColor:"green",
+        fontSize:"18px",
+        borderRadius:"20px"
+      }
+  return (
+
+    <div>
+      <p>{state.count}</p>
+      <button style={btn} onClick={()=>dispatch({type:"Increment"})}>Increment</button>
+      <button onClick={()=>dispatch({type:"Decrement"})}>Decrement</button>
+    </div>
+  )
+}
+
+export default UseReducer

@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Japan",
+    "population": "125.8 million",
+    "capital": "Tokyo",
+    "interestingFact": "Japan has more than 5.5 million vending machines."
+  },
+  {
+    "id": 2,
+    "name": "Brazil",
+    "population": "214 million",
+    "capital": "Brasília",
+    "interestingFact": "Brazil is home to the Amazon Rainforest, the largest rainforest in the world."
+  },
+  {
+    "id": 3,
+    "name": "Canada",
+    "population": "38.9 million",
+    "capital": "Ottawa",
+    "interestingFact": "Canada has the longest coastline of any country."
+  },
+  {
+    "id": 4,
+    "name": "Australia",
+    "population": "26.4 million",
+    "capital": "Canberra",
+    "interestingFact": "Australia is the only continent covered by a single country."
+  },
+  {
+    "id": 5,
+    "name": "India",
+    "population": "1.4 billion",
+    "capital": "New Delhi",
+    "interestingFact": "India is the world’s largest democracy."
+  },
+  {
+    "id": 6,
+    "name": "Germany",
+    "population": "84.5 million",
+    "capital": "Berlin",
+    "interestingFact": "Germany is the birthplace of the printing press."
+  },
+  {
+    "id": 7,
+    "name": "Egypt",
+    "population": "112 million",
+    "capital": "Cairo",
+    "interestingFact": "Egypt is home to the last surviving ancient wonder — the Great Pyramid of Giza."
+  },
+  {
+    "id": 8,
+    "name": "France",
+    "population": "65.6 million",
+    "capital": "Paris",
+    "interestingFact": "France is the most visited country in the world."
+  },
+  {
+    "id": 9,
+    "name": "South Korea",
+    "population": "52 million",
+    "capital": "Seoul",
+    "interestingFact": "South Korea has one of the fastest internet speeds globally."
+  },
+  {
+    "id": 10,
+    "name": "Kenya",
+    "population": "55 million",
+    "capital": "Nairobi",
+    "interestingFact": "Kenya is famous for its world-class long-distance runners."
+  }
+]

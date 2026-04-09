@@ -1,0 +1,29 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.todo {
+  border: 2px solid black;
+  width: 30%;
+text-align: center;
+}
+.form{
+    margin: 15px 0;
+}
+.form input{
+    width: 70%;
+    height: 38px;
+    border-radius: 5px;
+}
+.form button{
+    padding: 5px 20px;
+    background-color: green;
+    border: none;
+    color: #000;
+    border-radius: 5px;
+    height: 42px;
+    font-weight: bold;
+}
